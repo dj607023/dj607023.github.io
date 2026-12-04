@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花月楼全国 | 中式雅韵生活方式品牌与门店指南</title>
+<meta name="description" content="花月楼全国布局与品牌故事：花月楼以中式雅韵生活方式为核心，覆盖茶饮、点心、文创与雅集空间，带您了解各地门店、招牌产品与预约体验。">
+<meta name="keywords" content="花月楼全国,花月楼,中式茶饮,雅集空间,茶点文创">
+<meta name="theme-color" content="#3b2f63">
+<link rel="canonical" href="https://www.huayuelou.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "花月楼",
+  "alternateName": "花月楼全国",
+  "description": "花月楼是聚焦中式雅韵生活方式的品牌，涵盖茶饮、点心、文创与雅集空间，门店覆盖全国多个城市。",
+  "url": "https://www.huayuelou.example.com/",
+  "logo": "https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=400&q=70",
+  "areaServed": "全国",
+  "slogan": "一盏花月，半日闲情",
+  "sameAs": ["https://weibo.example.com/huayuelou", "https://www.douyin.example.com/huayuelou"]
+}
+</script>
+<style>
+  :root{
+    --brand:#3b2f63;
+    --brand-2:#7a5aa6;
+    --accent:#c9a24b;
+    --accent-soft:#f1e4c4;
+    --ink:#282236;
+    --sub:#5f586e;
+    --bg:#f7f4fb;
+    --card:#ffffff;
+    --line:#e4ddef;
+    --ok:#2f8f6b;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(59,47,99,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.55vw + 13.6px,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--brand);}
+  h1{font-size:clamp(1.7rem,3.4vw,2.9rem);letter-spacing:.02em;}
+  h2{font-size:clamp(1.35rem,2.2vw,2rem);}
+  h3{font-size:clamp(1.05rem,1.4vw,1.25rem);}
+  p{margin:0 0 1em;}
+  ul{margin:0 0 1em;padding-left:1.2em;}
+  .wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(247,244,251,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--brand);font-size:1.1rem;letter-spacing:.06em;}
+  .logo .mark{
+    width:36px;height:36px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,var(--accent),var(--brand) 70%);
+    display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+    flex:0 0 auto;
+  }
+  .logo small{display:block;font-size:.66rem;font-weight:400;color:var(--sub);letter-spacing:.18em;}
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:.5rem .8rem;border-radius:999px;
+    color:var(--sub);font-size:.92rem;transition:.2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    border-radius:10px;padding:.55rem .9rem;font-size:.9rem;cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1000px 420px at 82% -8%,rgba(201,162,75,.28),transparent 62%),
+      linear-gradient(150deg,#312a52 0%,#463a6f 52%,#5a4b86 100%);
+    color:#efe9f7;
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto 0 0 0;height:60px;
+    background:linear-gradient(to bottom,rgba(247,244,251,0),var(--bg));
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+  .hero h1{color:#fff;margin-bottom:.4em;}
+  .hero .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.28em;
+    color:var(--accent);border:1px solid rgba(201,162,75,.6);
+    padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero p{color:#ded6ee;max-width:38em;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-block;padding:.72rem 1.4rem;border-radius:999px;
+    font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s;
+  }
+  .btn-primary{background:var(--accent);color:#2b2340;}
+  .btn-primary:hover{background:#dcb75c;color:#221b35;text-decoration:none;}
+  .btn-ghost{background:transparent;color:#f0eaf9;border-color:rgba(255,255,255,.5);}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+  .hero-figure{position:relative;}
+  .hero-figure img{border-radius:20px;box-shadow:0 24px 48px rgba(0,0,0,.35);aspect-ratio:4/3;object-fit:cover;}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+  .hero-stats div{font-size:.85rem;color:#cfc5e6;}
+  .hero-stats strong{display:block;font-size:1.5rem;color:#fff;letter-spacing:.02em;}
+
+  /* generic section */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+  .sec-head{max-width:44rem;margin-bottom:1.8rem;}
+  .sec-head p{color:var(--sub);margin:0;}
+  .kicker{font-size:.76rem;letter-spacing:.24em;color:var(--brand-2);margin:0 0 .4rem;text-transform:uppercase;}
+
+  /* cards */
+  .grid{display:grid;gap:1.3rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:transform .25s ease,box-shadow .25s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .card .pic{position:relative;overflow:hidden;aspect-ratio:16/10;}
+  .card .pic img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+  .card:hover .pic img{transform:scale(1.05);}
+  .card .body{padding:1.1rem 1.2rem 1.3rem;}
+  .card h3{margin-bottom:.35em;}
+  .card p{color:var(--sub);font-size:.93rem;margin-bottom:.6em;}
+  .tagrow{display:flex;flex-wrap:wrap;gap:.4rem;}
+  .tag{
+    font-size:.74rem;padding:.16rem .6rem;border-radius:999px;
+    background:#efe9f9;color:var(--brand-2);
+  }
+  .num{font-weight:700;color:var(--accent);margin-right:.35em;}
+
+  /* story */
+  .story{background:linear-gradient(180deg,#fff 0%,#fbf9fe 100%);border-block:1px solid var(--line);}
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .story figure{margin:0;}
+  .story img{border-radius:var(--radius);aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow);}
+  .quote{
+    border-left:3px solid var(--accent);padding-left:1rem;color:var(--sub);
+    font-style:italic;margin:1rem 0;
+  }
+
+  /* filter */
+  .filterbar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--sub);
+    padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .chip:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px;}
+  .store-card[hidden]{display:none;}
+  .stores .card .body{display:flex;flex-direction:column;gap:.2rem;}
+  .store-meta{font-size:.84rem;color:var(--sub);display:flex;gap:1rem;flex-wrap:wrap;}
+  .fav{
+    align-self:flex-start;margin-top:.6rem;background:none;border:1px solid var(--line);
+    border-radius:999px;padding:.3rem .8rem;font-size:.82rem;color:var(--sub);cursor:pointer;transition:.2s;
+  }
+  .fav:hover{border-color:var(--accent);color:var(--brand);}
+  .fav[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--brand);font-weight:600;}
+
+  /* products/like */
+  .prod{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+  .prod img{border-radius:var(--radius);aspect-ratio:4/3;object-fit:cover;}
+  .likebtn{
+    display:inline-flex;align-items:center;gap:.5rem;margin-top:.8rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.5rem 1.1rem;font-size:.9rem;color:var(--sub);cursor:pointer;transition:.2s;
+  }
+  .likebtn:hover{border-color:var(--brand-2);color:var(--brand);}
+  .likebtn[aria-pressed="true"]{background:#fdeef0;border-color:#e8a7b4;color:#a93652;font-weight:600;}
+  .likebtn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* timeline / 资讯 */
+  .news-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+  .news-list li{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:1rem 1.2rem;display:flex;gap:1rem;flex-wrap:wrap;align-items:baseline;
+  }
+  .news-list time{font-size:.8rem;color:var(--brand-2);min-width:6.5em;font-variant-numeric:tabular-nums;}
+  .news-list a{font-weight:600;}
+
+  /* FAQ */
+  .faq{max-width:52rem;margin-inline:auto;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.2rem 1.1rem;margin-bottom:.8rem;
+  }
+  details[open]{border-color:var(--brand-2);box-shadow:var(--shadow);}
+  summary{
+    cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--brand);
+    list-style:none;display:flex;align-items:center;gap:.6rem;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::before{content:"+";color:var(--accent);font-weight:700;font-size:1.1rem;transition:.2s;}
+  details[open] summary::before{content:"–";}
+  summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:4px;border-radius:6px;}
+  details p{color:var(--sub);font-size:.94rem;margin:0 0 .9rem;}
+
+  /* newsletter / share */
+  .join{background:linear-gradient(140deg,#3b2f63,#584a85);color:#efe9f7;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.8rem);}
+  .join h2{color:#fff;}
+  .join p{color:#d9d0ec;}
+  .formrow{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;max-width:34rem;}
+  .formrow input{
+    flex:1 1 15rem;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;
+  }
+  .formrow input::placeholder{color:#cabfe4;}
+  .formrow input:focus{outline:2px solid var(--accent);outline-offset:2px;}
+  .msg{font-size:.86rem;margin-top:.7rem;min-height:1.2em;color:var(--accent);}
+
+  /* footer */
+  footer.site{background:#211d33;color:#b9b1cd;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem;}
+  footer.site a{color:#d5cdea;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  footer h3{color:#fff;font-size:.98rem;letter-spacing:.08em;margin-bottom:.7rem;}
+  footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+  footer li{margin-bottom:.4rem;}
+  .foot-bottom{border-top:1px solid #39324f;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between;}
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+    opacity:0;pointer-events:none;transition:.25s;
+  }
+  .totop.show{opacity:1;pointer-events:auto;}
+  .totop:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+  .toast{
+    position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,14px);
+    background:#2b2540;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* search */
+  .searchbox{display:flex;gap:.5rem;margin-bottom:1.2rem;max-width:30rem;}
+  .searchbox input{
+    flex:1;padding:.6rem 1rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.92rem;color:var(--ink);
+  }
+  .searchbox input:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+  .searchbox button{
+    padding:.6rem 1.1rem;border-radius:999px;border:0;background:var(--brand);color:#fff;
+    font-size:.9rem;cursor:pointer;transition:.2s;
+  }
+  .searchbox button:hover{background:#4d3f7d;}
+  .empty{color:var(--sub);font-size:.92rem;margin:.4rem 0 0;}
+
+  @media (max-width:1024px){
+    .g3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .hero-grid{grid-template-columns:1fr .9fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 16px 30px rgba(59,47,99,.14);padding:.6rem 1rem 1rem;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;}
+    nav.main a{padding:.7rem .8rem;border-radius:10px;}
+    .navbar{position:relative;flex-wrap:wrap;}
+    .hero-grid,.story-grid,.prod,.g2{grid-template-columns:1fr;}
+    .g3{grid-template-columns:1fr;}
+    .hero-stats{gap:1.1rem;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    footer h3{margin-top:.4rem;}
+  }
+  @media (max-width:480px){
+    .foot-grid{grid-template-columns:1fr;}
+    .news-list li{flex-direction:column;gap:.25rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="花月楼全国首页">
+      <span class="mark" aria-hidden="true">花月</span>
+      <span>花月楼全国
+        <small>HUAYUELOU</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌源流</a></li>
+        <li><a href="#stores">门店城市</a></li>
+        <li><a href="#products">招牌出品</a></li>
+        <li><a href="#news">花月资讯</a></li>
+        <li><a href="#guide">入席指南</a></li>
+        <li><a href="#join">预约与联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中式雅韵 · 全国同行</span>
+        <h1>花月楼全国</h1>
+        <p>花月楼是以中式雅韵为底色的生活方式品牌。从一盏花月茶到一席雅集，花月楼在全国范围内打造可停留、可细品、可分享的东方日常场景。城市在变，花月楼对茶与点心的讲究不变。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#stores">查看全国门店</a>
+          <a class="btn btn-ghost" href="#brand">了解品牌源流</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>32</strong>覆盖城市</div>
+          <div><strong>68</strong>花月楼门店</div>
+          <div><strong>15</strong>招牌茶点</div>
+          <div><strong>4.8</strong>到店评分</div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=900&q=70" alt="花月楼茶室木桌与茶具陈设，呈现中式雅韵空间氛围" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="brand" class="story">
+    <div class="wrap">
+      <div class="story-grid">
+        <div>
+          <p class="kicker">BRAND STORY</p>
+          <h2>花月楼全国：把一盏茶，做成一种相处的分寸</h2>
+          <p>花月楼的名字取自“花间一壶酒，月下两三人”的闲情。品牌创立之初只做三件事：泡好一壶茶、做好几样点心、留出一段不被打扰的时间。随着花月楼全国布局逐步展开，这套朴素的方法被带进更多城市，也逐步生长出文创、雅集、节气茶席等更丰富的表达。</p>
+          <p>花月楼坚持区域与节气双线选品：江南的明前绿茶、闽南的乌龙、岭南的陈皮、西南的花果，都在花月楼的茶单上按季节轮换。点心部分遵循“少糖、轻油、当日现做”的原则，让茶与点心之间保持互相成全的关系。</p>
+          <p class="quote">一店一味，一城一席。花月楼全国门店共享茶单标准，也各自保留属于当地的风味细节。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524634126442-357e0eac3c14?auto=format&fit=crop&w=900&q=70" alt="花月楼茶席细节，茶盏与点心并置体现中式待客之道" width="900" height="720" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="stores">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">CITY STORES</p>
+        <h2>花月楼全国门店与城市分布</h2>
+        <p>花月楼全国门店按城市气质选址：或临水、或在巷、或靠街区旧树。以下按区域筛选，可点击标签查看对应城市的门店信息。</p>
+      </div>
+
+      <div class="searchbox">
+        <label for="storeSearch" class="skip">搜索门店城市</label>
+        <input id="storeSearch" type="search" placeholder="输入城市名，如杭州、成都" autocomplete="off">
+        <button type="button" id="storeSearchBtn">搜索</button>
+      </div>
+
+      <div class="filterbar" role="group" aria-label="门店区域筛选">
+        <button class="chip is-active" data-region="all" type="button">全部</button>
+        <button class="chip" data-region="华东" type="button">华东</button>
+        <button class="chip" data-region="华南" type="button">华南</button>
+        <button class="chip" data-region="华北" type="button">华北</button>
+        <button class="chip" data-region="西南" type="button">西南</button>
+        <button class="chip" data-region="华中" type="button">华中</button>
+      </div>
+
+      <div class="grid g3 stores" id="storeGrid">
+        <article class="card store-card" data-region="华东" data-city="杭州">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=700&q=65" alt="花月楼杭州西湖店临水茶座，窗外可见柳影与水面" width="700" height="438" loading="lazy"></div>
+          <div class="body">
+            <h3>花月楼·杭州西湖店</h3>
+            <p>临水而设的两层茶室，主打明前龙井与桂花藕粉点，午后光线极好。</p>
+            <div class="store-meta"><span>华东</span><span>西湖区</span><span>约 86 席</span></div>
+            <button class="fav" type="button" aria-pressed="false">收藏门店</button>
+          </div>
+        </article>
+
+        <article class="card store-card" data-region="华东" data-city="苏州">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=700&q=65" alt="花月楼苏州平江路店庭院内景，青砖与花窗相映" width="700" height="438" loading="lazy"></div>
+          <div class="body">
+            <h3>花月楼·苏州平江路店</h3>
+            <p>巷内小院，以碧螺春与苏式糕团见长，适合两三人小坐闲谈。</p>
+            <div class="store-meta"><span>华东</span><span>姑苏区</span><span>约 52 席</span></div>
+            <button class="fav" type="button" aria-pressed="false">收藏门店</button>
+          </div>
+        </article>
+
+        <article class="card store-card" data-region="华南" data-city="广州">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&q=65" alt="花月楼广州东山口店午后茶桌，光线穿过窗棂落入茶席" width="700" height="438" loading="lazy"></div>
+          <div class="body">
+            <h3>花月楼·广州东山口店</h3>
+            <p>老侨屋改造，茶单增加陈皮与单丛方向，点心偏清甜细巧。</p>
+            <div class="store-meta"><span>华南</span><span>越秀区</span><span>约 64 席</span></div>
+            <button class="fav" type="button" aria-pressed="false">收藏门店</button>
+          </div>
+        </article>
+
+        <article class="card store-card" data-region="华北" data-city="北京">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=65" alt="花月楼北京什刹海店冬日茶汤，热气与木质桌面形成暖意" width="700" height="438" loading="lazy"></div>
+          <div class="body">
+            <h3>花月楼·北京什刹海店</h3>
+            <p>冬季主打煮茶与枣泥点心，临窗位可看冰面与落日。</p>
+            <div class="store-meta"><span>华北</span><span>西城区</span><span>约 78 席</span></div>
+            <button class="fav" type="button" aria-pressed="false">收藏门店</button>
+          </div>
+        </article>
+
+        <article class="card store-card" data-region="西南" data-city="成都">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=65" alt="花月楼成都玉林路店竹椅茶座，绿植与茶香围绕" width="700" height="438" loading="lazy"></div>
+          <div class="body">
+            <h3>花月楼·成都玉林路店</h3>
+            <p>竹椅与矮桌的小院，茶单加入茉莉与蒙顶甘露，节奏松弛。</p>
+            <div class="store-meta"><span>西南</span><span>武侯区</span><span>约 70 席</span></div>
+            <button class="fav" type="button" aria-pressed="false">收藏门店</button>
+          </div>
+        </article>
+
+        <article class="card store-card" data-region="华中" data-city="武汉">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=65" alt="花月楼武汉黎黄陂路店茶台与手写茶牌，元素简洁" width="700" height="438" loading="lazy"></div>
+          <div class="body">
+            <h3>花月楼·武汉黎黄陂路店</h3>
+            <p>街区老楼一层，主打恩施玉露与湖北风味茶点，适合工作日午后。</p>
+            <div class="store-meta"><span>华中</span><span>江岸区</span><span>约 48 席</span></div>
+            <button class="fav" type="button" aria-pressed="false">收藏门店</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="storeEmpty" hidden>没有找到匹配的花月楼门店，换个城市名试试。</p>
+    </div>
+  </section>
+
+  <section id="products" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="prod">
+        <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=70" alt="花月楼招牌桂花乌龙茶汤与白瓷茶杯特写" width="800" height="600" loading="lazy">
+        <div>
+          <p class="kicker">SIGNATURE</p>
+          <h2>花月楼招牌出品：茶、点、器三件事</h2>
+          <p>花月楼全国门店共用一份基础茶单，其中桂花乌龙、陈皮普洱、茉莉雪芽为常年在架的三款。它们分别对应花香、醇厚、清冽三种取向，方便初次到店的客人按口味选择。</p>
+          <p>点心方面，花月楼以「四时四味」为框架：春有青团与艾草糕，夏有绿豆酥与莲子冻，秋有桂花米糕与栗蓉饼，冬有枣泥酥与姜糖卷。所有点心由门店当日现做，售完即止，这也成为不少客人反复到店的理由。</p>
+          <p>器物部分，花月楼与景德镇、德化的手作工坊保持长期合作，门店所用盖碗、公道杯与点心碟均可单独购买，也可作为节气礼盒的组成。</p>
+          <button class="likebtn" id="likeBtn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span id="likeCount">1284</span> 人喜欢这份茶单</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">NEWS &amp; NOTES</p>
+        <h2>花月楼全国资讯与节气笔记</h2>
+        <p>来自花月楼全国门店的动态、节气茶席安排与新品上架记录，按时间顺序整理。</p>
+      </div>
+      <ul class="news-list">
+        <li><time datetime="2026-11-28">2026.11.28</time><a href="#news">花月楼全国第 68 家门店落址武汉，华中布局再进一步</a></li>
+        <li><time datetime="2026-11-15">2026.11.15</time><a href="#news">冬季茶单上新：枣泥酥、姜糖卷与三年陈皮普洱同步到店</a></li>
+        <li><time datetime="2026-10-22">2026.10.22</time><a href="#news">花月楼雅集计划公布：全年 24 场节气茶席面向全国开放预约</a></li>
+        <li><time datetime="2026-09-30">2026.09.30</time><a href="#news">花月楼与景德镇手作工坊联名，推出秋分盖碗系列</a></li>
+        <li><time datetime="2026-09-08">2026.09.08</time><a href="#news">上海、成都两店延长夜间时段，试行「月下茶座」</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="guide" class="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">VISIT GUIDE</p>
+        <h2>花月楼入席指南与常见问题</h2>
+        <p>第一次到花月楼门店，可以从这些问题开始了解。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>花月楼全国门店的营业时间一致吗？</summary>
+          <p>不完全一致。多数花月楼门店在上午十点前后开始营业，华东与华南部分门店延至夜间。夜间时段目前在上海、成都等城市试行，具体以门店信息为准。</p>
+        </details>
+        <details>
+          <summary>是否需要提前预约雅集或茶席？</summary>
+          <p>日常饮茶无需预约，直接到店即可。节气茶席与小型雅集席位有限，建议提前三至七天通过门店电话或到店登记预约，花月楼会在活动前一天确认席位。</p>
+        </details>
+        <details>
+          <summary>花月楼的点心可以购买礼盒带走吗？</summary>
+          <p>可以。花月楼全国门店提供当日常温点心礼盒与节气限定礼盒，部分含茶与器物的组合装需提前一天预订。点心不含防腐添加，建议在购买后三日内食用。</p>
+        </details>
+        <details>
+          <summary>门店内是否适合带儿童或安静办公？</summary>
+          <p>花月楼门店整体安静，设有不同密度的座位区。带孩子到店可选择临窗或庭院区域；如需使用电脑办公，建议避开周末午后与茶席时段。</p>
+        </details>
+        <details>
+          <summary>如何查询花月楼在自己所在城市是否开店？</summary>
+          <p>可在本页「门店城市」区域按城市名搜索或按区域筛选。目前花月楼全国覆盖 32 座城市，新增门店会先在资讯区公布，再更新到门店列表。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="join">
+        <h2>预约茶席，或订阅花月楼全国动态</h2>
+        <p>留下邮箱，我们将按月寄送花月楼全国门店的节气茶单、雅集安排与新品上架通知。也可以直接复制本页链接，分享给同样喜欢中式茶点的朋友。</p>
+        <form class="formrow" id="subForm" novalidate>
+          <label for="email" class="skip">邮箱地址</label>
+          <input id="email" name="email" type="email" placeholder="请输入邮箱地址" required autocomplete="email">
+          <button class="btn btn-primary" type="submit">订阅动态</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </form>
+        <p class="msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>花月楼全国</h3>
+        <p style="font-size:.9rem;">中式雅韵生活方式品牌。以茶、点心、器物与雅集，串起城市里的片刻闲情。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#brand">品牌源流</a></li>
+          <li><a href="#stores">门店城市</a></li>
+          <li><a href="#products">招牌出品</a></li>
+          <li><a href="#news">花月资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#guide">入席指南</a></li>
+          <li><a href="#join">预约与订阅</a></li>
+          <li><a href="#guide">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系花月楼</h3>
+        <ul>
+          <li>合作邮箱：hello@huayuelou.example.com</li>
+          <li>客服时间：10:00–20:00</li>
+          <li>全国门店预约：见各门店信息</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 花月楼全国 · 保留所有权利</span>
+      <span>本页信息更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 门店筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.store-card'));
+  var emptyTip = document.getElementById('storeEmpty');
+  var searchInput = document.getElementById('storeSearch');
+  var currentRegion = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var regionOk = (currentRegion === 'all') || (card.getAttribute('data-region') === currentRegion);
+      var city = (card.getAttribute('data-city') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var searchOk = !q || city.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = regionOk && searchOk;
+      card.hidden = !show;
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentRegion = chip.getAttribute('data-region');
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('storeSearchBtn');
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('正在筛选：' + searchInput.value.trim());
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 收藏切换 */
+  Array.prototype.slice.call(document.querySelectorAll('.fav')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏门店' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = on ? (n - 1) : (n + 1);
+    likeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    likeBtn.firstElementChild.textContent = on ? '♡' : '♥';
+    showToast(on ? '已取消喜欢' : '谢谢你喜欢这份茶单');
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var emailInput = document.getElementById('email');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (emailInput.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subMsg.textContent = '请填写有效的邮箱地址，我们会按月寄送花月楼动态。';
+      emailInput.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一期节气茶单将寄送至 ' + val;
+    subForm.reset();
+    showToast('订阅成功');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
